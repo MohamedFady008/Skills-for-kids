@@ -23,10 +23,18 @@ Mobile app built with Flutter + Firebase for child profiles, exams, and evaluati
 flutter pub get
 ```
 
-2. Create Firebase config files from examples:
+2. Create Firebase config files from examples.
+
+Windows (PowerShell):
 ```powershell
 Copy-Item android/app/google-services.json.example android/app/google-services.json
 Copy-Item firebase.json.example firebase.json
+```
+
+macOS / Linux:
+```bash
+cp android/app/google-services.json.example android/app/google-services.json
+cp firebase.json.example firebase.json
 ```
 
 3. Configure Firebase values:
